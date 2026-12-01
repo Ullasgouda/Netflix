@@ -9,44 +9,81 @@
 
 <body>
     <div class="netflix">
-        <!-- <div class="main"> -->
-        <h1 style="color: red;">NETFLIX</h1>
-        <!-- </div> -->
-        <div class="head">
-            <h1 style="color: aliceblue;">
-                <center>Unlimited movies,shows <br>
-                    and more</center>
-            </h1>
-            <h3 style="color: aliceblue;">
-                <center>Starts at ₹149. Cancel at any time. </center>
-            </h3>
-            <h3 style="color: aliceblue;">
-                <center>Ready to watch? Enter your email to create or restart your <br> membership.</center>
-            </h3>
-        </div>
-        <div class="SIDE">
-            <button style=" background-color:transparent;color: aliceblue ;">明 English ▽ </button>
-            <button style="background-color: rgb(249, 17, 17); color: rgb(249, 247, 247);">Sign in</button>
-        </div>
-        <div class="detail">
-            <button aria-placeholder="email address"></button>
-        </div>
+        <header>
+            <div class="nav">
+                <div class="main">
+                    <h1 style="color: red; font-style: oblique;">NETFLIX</h1>
+                </div>
+                <div class="SIDE">
+                    <button
+                        style=" background-color:black;color: aliceblue ;padding:10px;border-radius: 10px;font-size: 10px;">明
+                        English
+                        ▽ </button>
+                    <button
+                        style="background-color: rgb(249, 17, 17); color: rgb(249, 247, 247);padding:10px;border-radius: 10px;font-size: 10px;">Sign
+                        in</button>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div class="head">
+                <h1 style="color: aliceblue;">
+                    <center>Unlimited movies,shows <br>
+                        and more</center>
+                </h1>
+                <h3 style="color: aliceblue;">
+                    <center>Starts at ₹149. Cancel at any time. </center>
+                </h3>
+                <h3 style="color: aliceblue;">
+                    <center>Ready to watch? Enter your email to create or restart your <br> membership.</center>
+                </h3>
+            </div>
+        </main>
+
+
 
     </div>
 </body>
 
 </html>
 <style>
-    .netflix {
-
-        display: flex;
-        justify-content: space-between;
-        padding: 2px;
-        background-image: url(https://www.bing.com/th/id/OIP.JQROfhxqYY921VdLD2SGiQHaEK?w=193&h=135&c=8&rs=1&qlt=90&r=0&o=6&dpr=1.5&pid=ImgAns&rm=2);
-        filter: opacity(0.5);
+    * {
+        margin: 0;
+        padding: 0;
     }
 
+    main {
+        padding: 100px;
+    }
 
+    .netflix {
+
+        /* display: flex;
+        justify-content: space-between; */
+        /* padding: 20px; */
+        background-image: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(5, 5, 5, 1) 29%, rgba(255, 255, 255, 0) 100%), url("https://assets.nflxext.com/ffe/siteui/vlv3/530fc327-2ddb-4038-a3f0-2da2d9ccede1/9c547c8a-e707-4bdb-bdbc-843f134dd2a6/IN-en-20230619-popsignuptwoweeks-perspective_alpha_website_large.jpg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        /* background: linear-gradient(90deg, rgba(38, 38, 38, 1) 0%, rgba(5, 5, 5, 1) 45%, rgba(255, 255, 255, 1) 100%); */
+    }
+
+    header {
+        display: flex;
+        justify-content: start;
+        align-items: start;
+    }
+
+    .nav {
+        display: flex;
+        justify-content: space-around;
+        align-items: start;
+        gap: 700px;
+
+
+    }
+
+    /* 
     .main {
         justify-content: start;
         align-items: start;
@@ -54,15 +91,18 @@
     }
 
     .SIDE {
+        display: flex;
         justify-content: end;
-        align-items: end;
-        padding: 30px;
+        align-items: start;
+        gap: 10px;
     }
 
     .head {
         justify-content: center;
         align-items: center;
         padding: 50px;
-
-    }
+        text-align: center;
+        margin-top: 100px;
+        left: 100px;
+    } */
 </style>
